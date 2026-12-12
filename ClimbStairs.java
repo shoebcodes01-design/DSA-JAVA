@@ -1,3 +1,9 @@
+// Approach: Brute Force
+// Logic: Correct
+// Status: Time Limit Exceeded (TLE)
+// Reason: Time complexity is too high.
+
+
 public class ClimbStairs {
     
     public int climbStairs(int n) {
