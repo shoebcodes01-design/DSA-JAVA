@@ -1,4 +1,4 @@
-package ARRAY.BACKTRACKING;
+package BACKTRACKING;
 
 import java.util.ArrayList;
 import java.util.List;
